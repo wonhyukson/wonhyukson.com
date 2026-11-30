@@ -956,10 +956,6 @@
     "caption": "2025년 8월",
     "info": [
       {
-        "title": "사양",
-        "text": "인디고 인쇄, 중철제본, 148 x 210mm, 56쪽"
-      },
-      {
         "title": "기획, 탁본",
         "text": "공동"
       },
@@ -1056,6 +1052,10 @@
       {
         "title": "후원",
         "text": "인천광역시, 인천문화재단, 시작공간일부"
+      },
+      {
+        "title": "소개",
+        "text": "광명시민회관, CICA 미술관에서의 개인전, 작가노트, 정해선 큐레이터의 글을 엮은 도록입니다."
       },
       {
         "type": "PDF",
@@ -1157,6 +1157,81 @@
       "img/news/22-Vibrating-Birds-and-Handwritten-Letter/01.jpg",
       "img/news/22-Vibrating-Birds-and-Handwritten-Letter/02.png",
       "img/news/22-Vibrating-Birds-and-Handwritten-Letter/03.png"
+    ]
+  },
+  {
+    "type": "archives",
+    "id": "2026-Open-storage",
+    "collectionType": "group exhibition",
+    "title": "인천미술은행 신소장품전: 오픈 스토리지",
+    "year": 2026,
+    "caption": "2026년 11월 30일 - 12월 18일",
+    "info": [
+      {
+        "title": "장소",
+        "text": "경인교육대학교 인천캠퍼스 도서관 4층 인천미술은행 개방형 수장고"
+      },
+      {
+        "title": "주최·주관",
+        "text": "인천문화재단"
+      },
+      {
+        "title": "진행",
+        "text": "김한별"
+      }
+    ],
+    "thumb": "img/archive/2026-Open-storage/thumb.jpg",
+    "imgs": [
+      "img/archive/2026-Open-storage/thumb.jpg"
+    ]
+  },
+  {
+    "type": "archives",
+    "id": "2026-Incheonartroad-Project",
+    "collectionType": "project",
+    "title": "인천아트로드",
+    "year": 2026,
+    "caption": "2026년 10월 1일 - 31일",
+    "info": [
+      {
+        "title": "장소",
+        "text": "인천아트플랫폼, Shhh, 프로젝트 스페이스 코스모스, 부연, 공소 등 인천 25개의 공간"
+      },
+      {
+        "title": "주최·주관",
+        "text": "인천아트플랫폼"
+      },
+      {
+        "title": "기획",
+        "text": "인천아트플랫폼, 인천스펙타클, 손원혁"
+      },
+      {
+        "title": "진행",
+        "text": "인천스펙타클, 손원혁"
+      },
+      {
+        "title": "부대 프로그램",
+        "text": "인천아트워크 손원혁"
+      },
+      {
+        "title": "소개",
+        "text": "지역연계 프로젝트 인천아트로드는 시민들이 직접 문화예술공간을 찾아가 인천 미술 생태계를 경험하도록 마련한 예술 탐방 프로그램입니다."
+      },
+      {
+        "type": "PDF",
+        "link": "pdf/Incheonartroad Project.pdf",
+        "fileName": "인천아트로드 리플렛.pdf"
+      }
+    ],
+    "thumb": "img/archive/2026-Incheonartroad-Project/thumb.jpg",
+    "imgs": [
+      "img/archive/2026-Incheonartroad-Project/thumb.jpg",
+      "img/archive/2026-Incheonartroad-Project/01.jpg",
+      "img/archive/2026-Incheonartroad-Project/02.jpg",
+      "img/archive/2026-Incheonartroad-Project/03.jpg",
+      "img/archive/2026-Incheonartroad-Project/04.jpg",
+      "img/archive/2026-Incheonartroad-Project/05.jpg",
+      "img/archive/2026-Incheonartroad-Project/06.jpg"
     ]
   },
   {
@@ -1466,6 +1541,52 @@
       "img/archive/2022-assemblogy/03.jpg",
       "img/painting/harmony/03.jpg",
       "img/archive/2022-assemblogy/04.jpg"
+    ]
+  },
+  {
+    "type": "archives",
+    "id": "21-relativity-circuit",
+    "collectionType": "group exhibition",
+    "title": "상대성 회로: 지속 가능성 보고서",
+    "year": 2021,
+    "caption": "2021년 9월 29일 - 10월 4일",
+    "info": [
+      {
+        "title": "서문 발췌",
+        "text": "블록의 조립과 조합을 통해 인간의 특정 생애주기에만 나타나는 동심을 잡아내는 손원혁의 작업은 자신과 타인이 공통으로 소유했었던 마음을 이 자리에 소환해내어 (...) 그들은 각각이 겪어낸 현상과 의식의 양면들을 이미지로 잡아냄으로써 각자의 삶 속에서 살아내고자 하는 지속 가능성에 관한 대답을 제시한다."
+      },
+      {
+        "title": "참여 작가",
+        "text": "김성현, 김승민, 손원혁, 이세린"
+      },
+      {
+        "title": "장소",
+        "text": "동덕아트갤러리 (서울 종로구 우정국로 68)"
+      },
+      {
+        "title": "주최·주관",
+        "text": "동덕아트갤러리, 동덕여자대학교박물관"
+      },
+      {
+        "title": "총괄",
+        "text": "이승철, 조진희"
+      },
+      {
+        "title": "기획·진행",
+        "text": "김진주, 홍수진, 최아란, 한윤진"
+      }
+    ],
+    "thumb": "img/archive/2021-relativity-circuit/thumb.jpg",
+    "imgs": [
+      "img/archive/2021-relativity-circuit/thumb.jpg",
+      "img/archive/2021-relativity-circuit/01.jpg",
+      "img/archive/2021-relativity-circuit/07.jpg",
+      "img/archive/2021-relativity-circuit/08.jpg",
+      "img/archive/2021-relativity-circuit/02.jpg",
+      "img/archive/2021-relativity-circuit/03.jpg",
+      "img/archive/2021-relativity-circuit/04.jpg",
+      "img/archive/2021-relativity-circuit/05.jpg",
+      "img/archive/2021-relativity-circuit/06.jpg"
     ]
   }
 ]

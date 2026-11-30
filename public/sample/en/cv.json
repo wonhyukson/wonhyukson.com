@@ -33,63 +33,29 @@
         "title": "Group Exhibitions",
         "items": [
           {
+            "year": "2026",
+            "text": [
+              "Incheon Art Bank New Acquisitions: Exhbition Open Storage, Incheon Art Bank Open Storage, GINUE, Incheon, Korea"
+            ]
+          },
+          {
             "year": "2024",
             "text": [
               "WESS Exhibition / Publication daPalm, Seoul, Korea",
-              "Harmonic Drive moonrise kingdom, Seoul, Korea"
+              "Harmonic Drive, moonrise kingdom, Seoul, Korea"
             ]
           },
           {
             "year": "2022",
             "text": [
               "Vibrating Birds and Handwritten Letter, Art Sonje Center·S.A.P, Seoul, Korea, Online",
-              "VENOMOLD Gallery OOOJH, Seoul, Korea"
-            ]
-          }
-        ]
-      },
-      "project": {
-        "title": "Curatorial Projects",
-        "items": [
-          {
-            "year": "2026",
-            "text": [
-              "Incheon Art Road, Incheon Art Platform, Incheon (co-curated)"
+              "VENOMOLD, Gallery OOOJH, Seoul, Korea"
             ]
           },
           {
-            "year": "2025",
+            "year": "2021",
             "text": [
-              "Incheon-Qingdao Rubbing Project, Incheon·Qingdao (co-curated)"
-            ]
-          }
-        ]
-      },
-      "Publication": {
-        "title": "Publications",
-        "items": [
-          {
-            "year": "2023",
-            "text": [
-              "Dream Land·assemblogy, Independent Publishing"
-            ]
-          }
-        ]
-      },
-      "prizeArchive": {
-        "title": "Awards and Grants",
-        "items": [
-          {
-            "year": "2024",
-            "text": [
-              "Incheon Foundation For Arts & Culture grant(IFAC)"
-            ]
-          },
-          {
-            "year": "2023",
-            "text": [
-              "Incheon Foundation For Arts & Culture grant(IFAC)",
-              "Incheon Foundation For Arts & Culture, Space ilbu grant(IFAC)"
+              "Relativity Circuit: Sustainability Report, Dongduk art gallery, Seoul, Korea"
             ]
           }
         ]
@@ -141,6 +107,12 @@
         "title": "Group Exhibitions (*catalog)",
         "items": [
           {
+            "year": "2026",
+            "text": [
+              "Incheon Art Bank New Acquisitions: Exhbition Open Storage, Incheon Art Bank Open Storage, GINUE, Incheon, Korea"
+            ]
+          },
+          {
             "year": "2024",
             "text": [
               "WESS Exhibition / Publication, daPalm, Seoul, Korea",
@@ -152,6 +124,18 @@
             "text": [
               "Vibrating Birds and Handwritten Letter, Art Sonje Center·S.A.P, Seoul, Korea, Online*",
               "VENOMOLD, Gallery OOOJH, Seoul, Korea"
+            ]
+          },
+          {
+            "year": "2021",
+            "text": [
+              "Relativity Circuit: Sustainability Report, Dongduk art gallery, Seoul, Korea"
+            ]
+          },
+          {
+            "year": "2020",
+            "text": [
+              "Contactless, Culture Station Seoul 284 RTO, Seoul, Korea*"
             ]
           }
         ]
@@ -188,16 +172,40 @@
         "title": "Awards and Grants",
         "items": [
           {
+            "year": "2026",
+            "text": [
+              "International Exchange and Cooperation Program, Singapore (IFAC)"
+            ]
+          },
+          {
+            "year": "2025",
+            "text": [
+              "International Exchange and Cooperation Program, Qingdao, China (IFAC)"
+            ]
+          },
+          {
             "year": "2024",
             "text": [
-              "Incheon Foundation For Arts & Culture grant(IFAC)"
+              "Incheon Foundation For Arts & Culture grant (IFAC)"
             ]
           },
           {
             "year": "2023",
             "text": [
-              "Incheon Foundation For Arts & Culture grant(IFAC)",
-              "Incheon Foundation For Arts & Culture, Space ilbu grant(IFAC)"
+              "Incheon Foundation For Arts & Culture grant (IFAC)",
+              "Incheon Foundation For Arts & Culture, Space ilbu grant (IFAC)"
+            ]
+          },
+          {
+            "year": "2022",
+            "text": [
+              "Young Korean Artists Solo Show Series, CICA Museum"
+            ]
+          },
+          {
+            "year": "2021",
+            "text": [
+              "Gwangmyeong Cultural Foundation grant (GMCF)"
             ]
           }
         ]

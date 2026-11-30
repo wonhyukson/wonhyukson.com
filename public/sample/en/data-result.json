@@ -1057,6 +1057,10 @@
         "text": "Incheon Metropolitan City, Incheon Foundation for Arts and Culture, Space Ilbu"
       },
       {
+        "title": "Introduction",
+        "text": "Dreamland·assemblogy is a catalog that compiles individual exhibitions held at the Gwangmyeong Civic Center and CICA Museum, featuring artist's notes and a curator's essay by Haesun Chung."
+      },
+      {
         "type": "PDF",
         "link": "pdf/Dream Land·assemblogy.pdf",
         "fileName": "Dream Land·assemblogy.pdf"
@@ -1156,6 +1160,81 @@
       "img/news/22-Vibrating-Birds-and-Handwritten-Letter/01.jpg",
       "img/news/22-Vibrating-Birds-and-Handwritten-Letter/02.png",
       "img/news/22-Vibrating-Birds-and-Handwritten-Letter/03.png"
+    ]
+  },
+  {
+    "type": "archives",
+    "id": "2026-Open-storage",
+    "collectionType": "group exhibition",
+    "title": "Incheon Art Bank New Acquisitions: Exhbition Open storage",
+    "year": 2026,
+    "caption": "November 30 - December 18, 2026",
+    "info": [
+      {
+        "title": "Venue",
+        "text": "Incheon Art Bank Open Storage, 4F Library, Incheon Campus, Gyeongin National University of Education"
+      },
+      {
+        "title": "Organized by",
+        "text": "Incheon Foundation For Arts & Culture"
+      },
+      {
+        "title": "Coordinated by",
+        "text": "Hanbyeoul Kim"
+      }
+    ],
+    "thumb": "img/archive/2026-Open-storage/thumb.jpg",
+    "imgs": [
+      "img/archive/2026-Open-storage/thumb.jpg"
+    ]
+  },
+  {
+    "type": "archives",
+    "id": "2026-Incheonartroad-Project",
+    "collectionType": "project",
+    "title": "Inchoen Art Road",
+    "year": 2026,
+    "caption": "October 1 - 31, 2026",
+    "info": [
+      {
+        "title": "Venue",
+        "text": "25 venues in Incheon, including Incheon Art Platform, Shhh, Project space kosmos, Buyeon and Gongso"
+      },
+      {
+        "title": "Organized by",
+        "text": "Incheon Art Platform"
+      },
+      {
+        "title": "Curated by",
+        "text": "Incheon Art Platform, Incheon Spectacle, Wonhyuk Son"
+      },
+      {
+        "title": "Coordinated by",
+        "text": "Incheon Spectacle, Wonhyuk Son"
+      },
+      {
+        "title": "Public Program",
+        "text": "Incheon Art Walk Wonhyuk Son"
+      },
+      {
+        "title": "Introduction",
+        "text": "As a community-based project, Incheon Art Road is an art tour program that invites citizens to visit cultural and art spaces in person and experience Incheon's visual art ecosystem firsthand."
+      },
+      {
+        "type": "PDF",
+        "link": "pdf/Incheonartroad Project.pdf",
+        "fileName": "Inchoen Art Road Leaflet.pdf"
+      }
+    ],
+    "thumb": "img/archive/2026-Incheonartroad-Project/thumb.jpg",
+    "imgs": [
+      "img/archive/2026-Incheonartroad-Project/thumb.jpg",
+      "img/archive/2026-Incheonartroad-Project/01.jpg",
+      "img/archive/2026-Incheonartroad-Project/02.jpg",
+      "img/archive/2026-Incheonartroad-Project/03.jpg",
+      "img/archive/2026-Incheonartroad-Project/04.jpg",
+      "img/archive/2026-Incheonartroad-Project/05.jpg",
+      "img/archive/2026-Incheonartroad-Project/06.jpg"
     ]
   },
   {
@@ -1466,6 +1545,48 @@
       "img/archive/2022-assemblogy/03.jpg",
       "img/painting/harmony/03.jpg",
       "img/archive/2022-assemblogy/04.jpg"
+    ]
+  },
+  {
+    "type": "archives",
+    "id": "21-relativity-circuit",
+    "collectionType": "group exhibition",
+    "title": "Relativity Circuit: Sustainability Report",
+    "year": 2021,
+    "caption": "September 29 - October 4",
+    "info": [
+      {
+        "title": "Participating Artists",
+        "text": "Sunghyun Kim, Seungmin Kim, Wonhyuk Son, Serin Lee"
+      },
+      {
+        "title": "Venue",
+        "text": "Dongduk art gallery (68, Ujeongguk-ro, Jongno-gu, Seoul, South Korea)"
+      },
+      {
+        "title": "Organized by",
+        "text": "Dongduk art gallery, Dongduk Women's University Museum"
+      },
+      {
+        "title": "Directed by",
+        "text": "Lee Seungchul, Cho Jinhee"
+      },
+      {
+        "title": "Curated by",
+        "text": "Soojin Hong, Pearl Kim, Aran Choi, Yoonjin Han"
+      }
+    ],
+    "thumb": "img/archive/2021-relativity-circuit/thumb.jpg",
+    "imgs": [
+      "img/archive/2021-relativity-circuit/thumb.jpg",
+      "img/archive/2021-relativity-circuit/01.jpg",
+      "img/archive/2021-relativity-circuit/07.jpg",
+      "img/archive/2021-relativity-circuit/08.jpg",
+      "img/archive/2021-relativity-circuit/02.jpg",
+      "img/archive/2021-relativity-circuit/03.jpg",
+      "img/archive/2021-relativity-circuit/04.jpg",
+      "img/archive/2021-relativity-circuit/05.jpg",
+      "img/archive/2021-relativity-circuit/06.jpg"
     ]
   }
 ]
